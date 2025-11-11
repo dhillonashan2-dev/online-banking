@@ -11,14 +11,12 @@ A modern, feature-rich mobile banking application built with Flutter, simulating
 ## 🔗 Project Links
 
 ### 📦 **GitHub Repository:**
-**Link:** `https://github.com/YOUR_USERNAME/banking_app`
-
-> Replace `YOUR_USERNAME` with your actual GitHub username after pushing the code
+**Link:** [https://github.com/dhillonashan2-dev/online-banking](https://github.com/dhillonashan2-dev/online-banking)
 
 ### 🌐 **Live Demo (GitHub Pages):**
-**Link:** `https://YOUR_USERNAME.github.io/banking_app/`
+**Link:** [https://dhillonashan2-dev.github.io/online-banking/](https://dhillonashan2-dev.github.io/online-banking/)
 
-> This link will work after deploying to GitHub Pages (see deployment instructions below)
+> Live demo will be available in 2-3 minutes after GitHub Actions completes the deployment
 
 ---
 
@@ -294,119 +292,6 @@ dev_dependencies:
    # Windows
    flutter build windows
    ```
-
----
-
-## 🌐 Deploy to GitHub Pages (Get Live Demo Link)
-
-Follow these steps to deploy your app on GitHub Pages and get the live demo link:
-
-### Step 1: Build Web Version
-```bash
-flutter build web --base-href "/banking_app/"
-```
-
-### Step 2: Push to GitHub
-```bash
-# Initialize git (if not already done)
-git init
-
-# Add all files
-git add .
-
-# Commit changes
-git commit -m "Initial commit - Banking App"
-
-# Add remote (replace YOUR_USERNAME with your GitHub username)
-git remote add origin https://github.com/YOUR_USERNAME/banking_app.git
-
-# Push to main branch
-git push -u origin main
-```
-
-### Step 3: Deploy to GitHub Pages
-
-**Option A: Using GitHub Actions (Automatic - Recommended)**
-
-1. Create `.github/workflows/deploy.yml` file with this content:
-```yaml
-name: Deploy to GitHub Pages
-
-on:
-  push:
-    branches: [ main ]
-
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    
-    steps:
-    - uses: actions/checkout@v3
-    
-    - name: Setup Flutter
-      uses: subosito/flutter-action@v2
-      with:
-        flutter-version: '3.9.2'
-        channel: 'stable'
-    
-    - name: Install dependencies
-      run: flutter pub get
-    
-    - name: Build web
-      run: flutter build web --base-href "/banking_app/"
-    
-    - name: Deploy to GitHub Pages
-      uses: peaceiris/actions-gh-pages@v3
-      with:
-        github_token: ${{ secrets.GITHUB_TOKEN }}
-        publish_dir: ./build/web
-```
-
-2. Push this workflow file:
-```bash
-git add .github/workflows/deploy.yml
-git commit -m "Add GitHub Pages deployment workflow"
-git push
-```
-
-**Option B: Manual Deployment**
-
-1. Install gh-pages package globally:
-```bash
-npm install -g gh-pages
-```
-
-2. Deploy build folder:
-```bash
-gh-pages -d build/web
-```
-
-### Step 4: Enable GitHub Pages
-
-1. Go to your repository on GitHub: `https://github.com/YOUR_USERNAME/banking_app`
-2. Click on **Settings** tab
-3. Scroll down to **Pages** section (left sidebar)
-4. Under **Source**, select branch: `gh-pages` and folder: `/ (root)`
-5. Click **Save**
-6. Wait 1-2 minutes for deployment
-
-### Step 5: Get Your Links! 🎉
-
-After deployment completes, you'll have these two links:
-
-1. **GitHub Repository:** `https://github.com/YOUR_USERNAME/banking_app`
-2. **Live Demo:** `https://YOUR_USERNAME.github.io/banking_app/`
-
-Share both links with your teacher!
-
-### Troubleshooting
-
-**If the live link doesn't work:**
-- Make sure you built with correct base-href: `--base-href "/banking_app/"`
-- Check GitHub Pages is enabled in repository settings
-- Wait a few minutes after deployment
-- Clear browser cache and try again
-- Make sure repository is **public** (not private)
 
 ---
 
