@@ -1,0 +1,220 @@
+{
+  "transactions": {
+    "Chequing": [
+      {
+        "date": "2025-11-11",
+        "description": "Coffee Shop",
+        "amount": -12.75
+      },
+      {
+        "date": "2025-11-10",
+        "description": "Grocery Store",
+        "amount": -85.30
+      },
+      {
+        "date": "2025-11-10",
+        "description": "Uber Ride",
+        "amount": -22.50
+      },
+      {
+        "date": "2025-11-09",
+        "description": "Salary Deposit",
+        "amount": 3000.00
+      },
+      {
+        "date": "2025-11-09",
+        "description": "Pharmacy",
+        "amount": -34.99
+      },
+      {
+        "date": "2025-11-08",
+        "description": "Electric Bill",
+        "amount": -120.00
+      },
+      {
+        "date": "2025-11-08",
+        "description": "Internet Bill",
+        "amount": -79.99
+      },
+      {
+        "date": "2025-11-07",
+        "description": "Restaurant Dinner",
+        "amount": -68.40
+      },
+      {
+        "date": "2025-11-06",
+        "description": "Grocery Store",
+        "amount": -112.85
+      },
+      {
+        "date": "2025-11-05",
+        "description": "Gas Station",
+        "amount": -55.00
+      },
+      {
+        "date": "2025-11-04",
+        "description": "Movie Tickets",
+        "amount": -38.00
+      },
+      {
+        "date": "2025-11-03",
+        "description": "Bookstore",
+        "amount": -45.99
+      },
+      {
+        "date": "2025-11-02",
+        "description": "ATM Withdrawal",
+        "amount": -100.00
+      },
+      {
+        "date": "2025-11-01",
+        "description": "Gym Membership",
+        "amount": -49.99
+      },
+      {
+        "date": "2025-10-31",
+        "description": "Online Subscription",
+        "amount": -15.99
+      }
+    ],
+    "Savings": [
+      {
+        "date": "2025-11-10",
+        "description": "Transfer from Chequing",
+        "amount": 500.00
+      },
+      {
+        "date": "2025-11-08",
+        "description": "Freelance Income",
+        "amount": 750.00
+      },
+      {
+        "date": "2025-11-07",
+        "description": "Transfer from Chequing",
+        "amount": 300.00
+      },
+      {
+        "date": "2025-11-05",
+        "description": "Interest Payment",
+        "amount": 25.00
+      },
+      {
+        "date": "2025-11-01",
+        "description": "Monthly Savings Transfer",
+        "amount": 1000.00
+      },
+      {
+        "date": "2025-10-30",
+        "description": "Transfer to Chequing",
+        "amount": -200.00
+      },
+      {
+        "date": "2025-10-28",
+        "description": "Investment Return",
+        "amount": 125.50
+      },
+      {
+        "date": "2025-10-25",
+        "description": "Birthday Gift",
+        "amount": 500.00
+      },
+      {
+        "date": "2025-10-20",
+        "description": "Transfer from Chequing",
+        "amount": 400.00
+      },
+      {
+        "date": "2025-10-15",
+        "description": "Interest Payment",
+        "amount": 22.75
+      },
+      {
+        "date": "2025-10-10",
+        "description": "Bonus Deposit",
+        "amount": 1500.00
+      },
+      {
+        "date": "2025-10-05",
+        "description": "Transfer from Chequing",
+        "amount": 350.00
+      }
+    ],
+    "Credit Card": [
+      {
+        "date": "2025-11-11",
+        "description": "Gas Station",
+        "amount": -52.30
+      },
+      {
+        "date": "2025-11-10",
+        "description": "Online Shopping",
+        "amount": -150.00
+      },
+      {
+        "date": "2025-11-10",
+        "description": "Clothing Store",
+        "amount": -89.99
+      },
+      {
+        "date": "2025-11-09",
+        "description": "Restaurant Lunch",
+        "amount": -42.50
+      },
+      {
+        "date": "2025-11-08",
+        "description": "Electronics Store",
+        "amount": -299.99
+      },
+      {
+        "date": "2025-11-07",
+        "description": "Grocery Store",
+        "amount": -65.45
+      },
+      {
+        "date": "2025-11-06",
+        "description": "Restaurant",
+        "amount": -75.50
+      },
+      {
+        "date": "2025-11-05",
+        "description": "Online Subscription",
+        "amount": -12.99
+      },
+      {
+        "date": "2025-11-04",
+        "description": "Payment Received",
+        "amount": 500.00
+      },
+      {
+        "date": "2025-11-03",
+        "description": "Coffee Shop",
+        "amount": -18.75
+      },
+      {
+        "date": "2025-11-02",
+        "description": "Pharmacy",
+        "amount": -28.99
+      },
+      {
+        "date": "2025-11-01",
+        "description": "Streaming Service",
+        "amount": -14.99
+      },
+      {
+        "date": "2025-10-30",
+        "description": "Furniture Store",
+        "amount": -450.00
+      },
+      {
+        "date": "2025-10-28",
+        "description": "Hotel Booking",
+        "amount": -225.00
+      },
+      {
+        "date": "2025-10-25",
+        "description": "Car Rental",
+        "amount": -180.00
+      }
+    ]
+  }
+}

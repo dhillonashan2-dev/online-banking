@@ -1,0 +1,19 @@
+{
+  "accounts": [
+    {
+      "type": "Chequing",
+      "account_number": "****1234",
+      "balance": 2500.50
+    },
+    {
+      "type": "Savings",
+      "account_number": "****5678",
+      "balance": 10000.00
+    },
+    {
+      "type": "Credit Card",
+      "account_number": "****9012",
+      "balance": -1250.75
+    }
+  ]
+}
